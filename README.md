@@ -3,8 +3,8 @@
 Home lab I built to practise 1st line IT support. Windows Server, Windows 11, Microsoft 365, Intune and Jira, all running in VirtualBox.
 
 Videos:
-- Lab walkthrough: https://youtu.be/1J6hfjl-TAc
-- Jira tickets: https://youtu.be/1tqk1oRCJkA
+- Jira Tickets: https://youtu.be/1J6hfjl-TAc
+- Lab Walkthrough: https://youtu.be/1tqk1oRCJkA
 
 ## Setup
 
